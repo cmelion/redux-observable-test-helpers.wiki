@@ -1,4 +1,3 @@
 Welcome to the redux-observable-test-helpers wiki!
 
-
-https://hbocodelabs.github.io/Toolshed-Client/
+There is some additional documentation in the testing tab at https://hbocodelabs.github.io/Toolshed-Client/
